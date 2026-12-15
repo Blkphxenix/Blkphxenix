@@ -1,8 +1,8 @@
-name: Generate Contribution Snake
+name: Generate Contribution Snake & P5 Activity Graph
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "0 14 * * *"
   workflow_dispatch:
   push:
     branches:
@@ -25,7 +25,132 @@ jobs:
             dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=#E60012&color_dots=#161B22,#4A040A,#8A030E,#C40212,#E60012
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FFFFFF&color_dots=#161B22,#4A040A,#8A030E,#C40212,#E60012
 
-      - name: Push snake SVGs to output branch
+      - name: Generate Persona 5 Live Activity Graph SVG
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          python3 - << 'PY'
+          import json, math, os, pathlib, urllib.request
+
+          user = os.environ["GH_USER"]
+          token = os.environ["GH_TOKEN"]
+          query = """
+          query($login: String!) {
+            user(login: $login) {
+              contributionsCollection {
+                contributionCalendar {
+                  weeks {
+                    contributionDays {
+                      date
+                      contributionCount
+                    }
+                  }
+                }
+              }
+            }
+          }
+          """
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": query, "variables": {"login": user}}).encode("utf-8"),
+              headers={
+                  "Authorization": f"Bearer {token}",
+                  "Content-Type": "application/json",
+                  "User-Agent": "p5-profile-graph",
+              },
+          )
+          with urllib.request.urlopen(req) as resp:
+              payload = json.loads(resp.read().decode("utf-8"))
+
+          days = [
+              d
+              for w in payload["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+              for d in w["contributionDays"]
+          ][-14:]
+
+          counts = [int(d["contributionCount"]) for d in days]
+          max_c = max(max(counts), 5)
+          step = max(1, math.ceil(max_c / 5))
+          y_top_val = step * 5
+
+          W, H = 840, 275
+          x0, x1 = 76, 804
+          y0, y1 = 224, 52
+          n = len(counts)
+
+          pts = []
+          for i, c in enumerate(counts):
+              px = x0 + (x1 - x0) * i / max(1, n - 1)
+              py = y0 - (y0 - y1) * (c / y_top_val)
+              pts.append((px, py))
+
+          # Monotone horizontal tangents so curve never overshoots below baseline y0
+          slopes = []
+          for i in range(n):
+              if i == 0:
+                  s = (pts[1][1] - pts[0][1]) / (pts[1][0] - pts[0][0])
+              elif i == n - 1:
+                  s = (pts[-1][1] - pts[-2][1]) / (pts[-1][0] - pts[-2][0])
+              else:
+                  d0 = (pts[i][1] - pts[i - 1][1]) / (pts[i][0] - pts[i - 1][0])
+                  d1 = (pts[i + 1][1] - pts[i][1]) / (pts[i + 1][0] - pts[i][0])
+                  s = 0.0 if d0 * d1 <= 0 else (d0 + d1) / 2.0
+              slopes.append(s)
+
+          d_path = [f"M {pts[0][0]:.1f} {pts[0][1]:.1f}"]
+          for i in range(n - 1):
+              dx = (pts[i + 1][0] - pts[i][0]) / 3.0
+              c1x, c1y = pts[i][0] + dx, min(y0, pts[i][1] + slopes[i] * dx)
+              c2x, c2y = pts[i + 1][0] - dx, min(y0, pts[i + 1][1] - slopes[i + 1] * dx)
+              d_path.append(f"C {c1x:.1f} {c1y:.1f}, {c2x:.1f} {c2y:.1f}, {pts[i+1][0]:.1f} {pts[i+1][1]:.1f}")
+
+          line_d = " ".join(d_path)
+          area_d = f"{line_d} L {pts[-1][0]:.1f} {y0:.1f} L {pts[0][0]:.1f} {y0:.1f} Z"
+
+          grid = []
+          for k in range(6):
+              val = step * k
+              gy = y0 - (y0 - y1) * (val / y_top_val)
+              grid.append(f'<line x1="{x0}" y1="{gy:.1f}" x2="{x1}" y2="{gy:.1f}" stroke="#21262D" stroke-width="1" stroke-dasharray="3 4"/>')
+              grid.append(f'<text x="{x0 - 12}" y="{gy + 4:.1f}" fill="#8B949E" font-size="10.5" text-anchor="end">{val}</text>')
+
+          for i, (px, py) in enumerate(pts):
+              grid.append(f'<line x1="{px:.1f}" y1="{y1}" x2="{px:.1f}" y2="{y0}" stroke="#161B22" stroke-width="1"/>')
+              grid.append(f'<text x="{px:.1f}" y="{y0 + 20}" fill="#8B949E" font-size="10.5" text-anchor="middle">{i + 1}</text>')
+
+          dots = "".join(
+              f'<circle cx="{px:.1f}" cy="{py:.1f}" r="3.4" fill="#FFFFFF" stroke="#E60012" stroke-width="2"/>'
+              for px, py in pts
+          )
+
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="My Contributions">
+            <defs>
+              <linearGradient id="p5Area" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#E60012" stop-opacity="0.38"/>
+                <stop offset="100%" stop-color="#E60012" stop-opacity="0.02"/>
+              </linearGradient>
+              <style>
+                text {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }}
+              </style>
+            </defs>
+            <rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="6" fill="#0D1117" stroke="#161B22" stroke-width="1"/>
+            <text x="{W/2:.0f}" y="28" fill="#F0F6FC" font-size="13.5" font-weight="600" text-anchor="middle">My Contributions</text>
+            <text x="22" y="{(y0+y1)/2:.0f}" fill="#8B949E" font-size="11" text-anchor="middle" transform="rotate(-90 22 {(y0+y1)/2:.0f})">Contributions</text>
+            <text x="{(x0+x1)/2:.0f}" y="{H - 10}" fill="#8B949E" font-size="11" text-anchor="middle">Days (Last 14 Days)</text>
+            {"".join(grid)}
+            <path d="{area_d}" fill="url(#p5Area)"/>
+            <path d="{line_d}" fill="none" stroke="#E60012" stroke-width="2.5" stroke-linecap="round"/>
+            {dots}
+          </svg>'''
+
+          out = pathlib.Path("dist/p5-activity-graph.svg")
+          out.parent.mkdir(parents=True, exist_ok=True)
+          out.write_text(svg, encoding="utf-8")
+          print("Generated", out, "max=", max_c, "counts=", counts)
+          PY
+
+      - name: Push SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

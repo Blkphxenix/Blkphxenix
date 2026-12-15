@@ -62,8 +62,8 @@ At the moment, I am developing end-to-end analytics case studies, dimensional <c
 
 <div align="center">
   <img src="./assets/p5-contributions.svg" width="330" alt="My Contributions" />
-  <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Blkphxenix&bg_color=0d1117&color=ffffff&line=e60012&point=ffffff&area=true&area_color=e60012&hide_border=true&custom_title=My%20Contributions" width="100%" alt="My Contributions Graph" />
+  <br /><br />
+  <img src="https://raw.githubusercontent.com/Blkphxenix/Blkphxenix/output/p5-activity-graph.svg" width="100%" alt="My Contributions Graph" />
 </div>
 
 <br />
