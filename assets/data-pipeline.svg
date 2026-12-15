@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 224" width="100%" height="100%" role="img" aria-label="End-to-End Analytics and Business Intelligence Pipeline">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C16"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+      @keyframes flowDash {
+        to { stroke-dashoffset: -24; }
+      }
+      .flow-line {
+        stroke-dasharray: 6 6;
+        animation: flowDash 1.2s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="220" rx="18" fill="url(#pipeBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Section Eyebrow -->
+  <circle cx="44" cy="30" r="4" fill="#F59E0B"/>
+  <text x="58" y="34" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#94A3B8">END-TO-END ANALYTICS &amp; BUSINESS INTELLIGENCE ARCHITECTURE</text>
+
+  <!-- Stage 1: Ingest & Query -->
+  <g>
+    <rect x="36" y="54" width="252" height="146" rx="14" fill="#0D1425" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="54" y="70" width="34" height="34" rx="8" fill="#0C233C"/>
+    <!-- DB Cylinder Icon -->
+    <ellipse cx="71" cy="81" rx="9" ry="3.5" fill="none" stroke="#38BDF8" stroke-width="1.6"/>
+    <path d="M 62 81 V 93 C 62 95 66 96.5 71 96.5 C 76 96.5 80 95 80 93 V 81" fill="none" stroke="#38BDF8" stroke-width="1.6"/>
+    <path d="M 62 87 C 62 89 66 90.5 71 90.5 C 76 90.5 80 89 80 87" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+
+    <text x="100" y="84" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8">STAGE 01</text>
+    <text x="100" y="101" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">Ingest &amp; SQL Query</text>
+
+    <text x="54" y="130" class="sans" font-size="12" font-weight="600" fill="#BAE6FD">SQL Server • MySQL • MongoDB</text>
+    <text x="54" y="152" class="sans" font-size="11.5" fill="#94A3B8">Relational schema design, CTEs,</text>
+    <text x="54" y="170" class="sans" font-size="11.5" fill="#94A3B8">complex JOINs &amp; raw extraction.</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line class="flow-line" x1="292" y1="127" x2="322" y2="127" stroke="#38BDF8" stroke-width="2"/>
+  <polygon points="320,122 328,127 320,132" fill="#38BDF8"/>
+
+  <!-- Stage 2: Clean & Transform -->
+  <g>
+    <rect x="330" y="54" width="252" height="146" rx="14" fill="#0D1425" stroke="#10B981" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="348" y="70" width="34" height="34" rx="8" fill="#072922"/>
+    <!-- Code/Transform Icon -->
+    <path d="M 361 82 L 356 87 L 361 92 M 369 82 L 374 87 L 369 92 M 367 79 L 363 95" fill="none" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="394" y="84" class="mono" font-size="10.5" font-weight="700" fill="#34D399">STAGE 02</text>
+    <text x="394" y="101" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">Automated ETL</text>
+
+    <text x="348" y="130" class="sans" font-size="12" font-weight="600" fill="#A7F3D0">Python • Pandas • Power Query</text>
+    <text x="348" y="152" class="sans" font-size="11.5" fill="#94A3B8">Null/sentinel cleaning, type parsing,</text>
+    <text x="348" y="170" class="sans" font-size="11.5" fill="#94A3B8">validation rules &amp; script pipelines.</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line class="flow-line" x1="586" y1="127" x2="616" y2="127" stroke="#34D399" stroke-width="2"/>
+  <polygon points="614,122 622,127 614,132" fill="#34D399"/>
+
+  <!-- Stage 3: Dimensional Model -->
+  <g>
+    <rect x="624" y="54" width="252" height="146" rx="14" fill="#0D1425" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1.3"/>
+    <rect x="642" y="70" width="34" height="34" rx="8" fill="#1C1338"/>
+    <!-- Star Schema Nodes Icon -->
+    <circle cx="659" cy="87" r="3.5" fill="#A78BFA"/>
+    <circle cx="650" cy="79" r="2.2" fill="#C4B5FD"/>
+    <circle cx="668" cy="79" r="2.2" fill="#C4B5FD"/>
+    <circle cx="650" cy="95" r="2.2" fill="#C4B5FD"/>
+    <circle cx="668" cy="95" r="2.2" fill="#C4B5FD"/>
+    <path d="M 650 79 L 659 87 L 668 79 M 650 95 L 659 87 L 668 95" stroke="#A78BFA" stroke-width="1.3"/>
+
+    <text x="688" y="84" class="mono" font-size="10.5" font-weight="700" fill="#A78BFA">STAGE 03</text>
+    <text x="688" y="101" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">Star Schema &amp; DAX</text>
+
+    <text x="642" y="130" class="sans" font-size="12" font-weight="600" fill="#DDD6FE">Dimensional Modeling • DAX</text>
+    <text x="642" y="152" class="sans" font-size="11.5" fill="#94A3B8">Fact/dimension tables, Time</text>
+    <text x="642" y="170" class="sans" font-size="11.5" fill="#94A3B8">Intelligence, MoM/YoY &amp; margins.</text>
+  </g>
+
+  <!-- Connector 3 -> 4 -->
+  <line class="flow-line" x1="880" y1="127" x2="910" y2="127" stroke="#F59E0B" stroke-width="2"/>
+  <polygon points="908,122 916,127 908,132" fill="#F59E0B"/>
+
+  <!-- Stage 4: Executive BI -->
+  <g>
+    <rect x="918" y="54" width="246" height="146" rx="14" fill="#0D1425" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1.3"/>
+    <rect x="936" y="70" width="34" height="34" rx="8" fill="#2A1C08"/>
+    <!-- Bar Chart Icon -->
+    <rect x="945" y="88" width="4" height="8" rx="1" fill="#FBBF24"/>
+    <rect x="951" y="83" width="4" height="13" rx="1" fill="#FBBF24"/>
+    <rect x="957" y="78" width="4" height="18" rx="1" fill="#F59E0B"/>
+
+    <text x="982" y="84" class="mono" font-size="10.5" font-weight="700" fill="#FBBF24">STAGE 04</text>
+    <text x="982" y="101" class="sans" font-size="14.5" font-weight="700" fill="#F8FAFC">BI &amp; Storytelling</text>
+
+    <text x="936" y="130" class="sans" font-size="12" font-weight="600" fill="#FDE68A">Power BI • Seaborn • Excel</text>
+    <text x="936" y="152" class="sans" font-size="11.5" fill="#94A3B8">Interactive KPI dashboards &amp; clear</text>
+    <text x="936" y="170" class="sans" font-size="11.5" fill="#94A3B8">insights for executive decisions.</text>
+  </g>
+</svg>

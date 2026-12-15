@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="100%" height="100%" role="img" aria-label="Featured Repository: Anime-Data-Analysis (30,763 MyAnimeList Records EDA)">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0F1D"/>
+      <stop offset="100%" stop-color="#111A2E"/>
+    </linearGradient>
+    <linearGradient id="accentStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="bellFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.02"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="216" rx="18" fill="url(#cardBg)" stroke="url(#accentStroke)" stroke-width="1.6"/>
+
+  <!-- Left Content -->
+  <rect x="38" y="30" width="234" height="24" rx="12" fill="#0C233C" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="155" y="46" class="mono" font-size="10.5" font-weight="700" fill="#7DD3FC" text-anchor="middle">FEATURED PUBLIC REPOSITORY</text>
+
+  <text x="38" y="88" class="sans" font-size="23" font-weight="800" fill="#F8FAFC">Blkphxenix / Anime-Data-Analysis</text>
+
+  <text x="38" y="118" class="sans" font-size="13.8" fill="#94A3B8">End-to-end Exploratory Data Analysis across 30,763 MyAnimeList records (24 variables).</text>
+  <text x="38" y="140" class="sans" font-size="13.8" fill="#94A3B8">Modular Python cleaning pipeline, 1970–2025 studio benchmarks &amp; correlation matrices.</text>
+
+  <!-- Tech Tags & CTA -->
+  <g class="mono" font-size="11" font-weight="600">
+    <circle cx="46" cy="176" r="5.5" fill="#3572A5"/>
+    <text x="58" y="180" fill="#E2E8F0">Python 3.10+</text>
+
+    <rect x="158" y="163" width="76" height="24" rx="6" fill="#1E293B"/>
+    <text x="196" y="179" fill="#BAE6FD" text-anchor="middle">Pandas</text>
+
+    <rect x="244" y="163" width="84" height="24" rx="6" fill="#1E293B"/>
+    <text x="286" y="179" fill="#A7F3D0" text-anchor="middle">Seaborn</text>
+
+    <rect x="338" y="163" width="128" height="24" rx="6" fill="#1E293B"/>
+    <text x="402" y="179" fill="#FDE68A" text-anchor="middle">8x 200-DPI Plots</text>
+
+    <rect x="476" y="163" width="166" height="24" rx="6" fill="#291D09" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1"/>
+    <text x="559" y="179" fill="#FBBF24" text-anchor="middle">Click to View Repo -&gt;</text>
+  </g>
+
+  <!-- Right Analytical Mini-Plot Card -->
+  <g>
+    <rect x="780" y="26" width="382" height="168" rx="14" fill="#080D1A" stroke="#1E293B" stroke-width="1.3"/>
+    <text x="802" y="50" class="mono" font-size="10.5" font-weight="700" fill="#94A3B8">MAL SCORE DISTRIBUTION &amp; BENCHMARKS</text>
+
+    <!-- Distribution Bell Curve -->
+    <path d="M 804 146 C 845 146, 875 140, 905 112 C 930 88, 948 68, 968 68 C 988 68, 1006 88, 1031 112 C 1061 140, 1095 146, 1138 146 L 1138 148 L 804 148 Z" fill="url(#bellFill)"/>
+    <path d="M 804 146 C 845 146, 875 140, 905 112 C 930 88, 948 68, 968 68 C 988 68, 1006 88, 1031 112 C 1061 140, 1095 146, 1138 146" fill="none" stroke="#38BDF8" stroke-width="2.4"/>
+
+    <!-- Mean Line -->
+    <line x1="968" y1="62" x2="968" y2="148" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <circle cx="968" cy="68" r="4" fill="#F59E0B"/>
+    <text x="978" y="73" class="mono" font-size="10" font-weight="700" fill="#FBBF24">mean = 6.41 ± 0.89</text>
+
+    <!-- Bottom Stat Row -->
+    <line x1="802" y1="154" x2="1140" y2="154" stroke="#1E293B" stroke-width="1"/>
+    <text x="802" y="175" class="mono" font-size="10.5" fill="#CBD5E1">n = <tspan fill="#38BDF8" font-weight="700">30,763</tspan></text>
+    <text x="916" y="175" class="mono" font-size="10.5" fill="#CBD5E1">vars = <tspan fill="#A78BFA" font-weight="700">24</tspan></text>
+    <text x="1012" y="175" class="mono" font-size="10.5" fill="#CBD5E1">corr r = <tspan fill="#34D399" font-weight="700">0.99</tspan></text>
+  </g>
+</svg>

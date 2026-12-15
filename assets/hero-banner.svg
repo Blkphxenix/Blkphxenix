@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" height="100%" role="img" aria-label="Julián E. De La Cruz Charles - Data Analyst &amp; Business Intelligence Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1323"/>
+      <stop offset="100%" stop-color="#11192E"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="52%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <linearGradient id="barAmberCyan" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.5"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <linearGradient id="trendGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="60%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <radialGradient id="amberGlow" cx="18%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cyanGlow" cx="84%" cy="78%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="gridPattern" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.45"/>
+    </pattern>
+
+    <clipPath id="bannerClip">
+      <rect x="2" y="2" width="1196" height="336" rx="20"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+      @keyframes pulseRing {
+        0% { r: 4.5; opacity: 0.8; }
+        100% { r: 11; opacity: 0; }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes dashGlow {
+        0% { stroke-dashoffset: 420; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes barBreathe {
+        0%, 100% { opacity: 0.88; }
+        50% { opacity: 1; }
+      }
+      .pulse-ring { animation: pulseRing 2.2s cubic-bezier(0, 0, 0.2, 1) infinite; }
+      .telemetry-card { animation: floatSlow 6s ease-in-out infinite; }
+      .trend-line {
+        stroke-dasharray: 420;
+        stroke-dashoffset: 0;
+        animation: dashGlow 2.6s ease-out forwards;
+      }
+      .bar-anim { animation: barBreathe 3.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Main Background & Ambient Glows -->
+  <g clip-path="url(#bannerClip)">
+    <rect x="2" y="2" width="1196" height="336" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="1196" height="336" fill="url(#gridPattern)"/>
+    <rect x="2" y="2" width="1196" height="336" fill="url(#amberGlow)"/>
+    <rect x="2" y="2" width="1196" height="336" fill="url(#cyanGlow)"/>
+
+    <!-- Subtle Decorative Constellation Lines -->
+    <g stroke="#334155" stroke-width="1" stroke-opacity="0.45" fill="none">
+      <path d="M 650 38 L 710 68 L 690 128"/>
+      <circle cx="650" cy="38" r="2.5" fill="#F59E0B" fill-opacity="0.6"/>
+      <circle cx="710" cy="68" r="2.5" fill="#38BDF8" fill-opacity="0.6"/>
+      <circle cx="690" cy="128" r="2" fill="#A78BFA" fill-opacity="0.6"/>
+    </g>
+  </g>
+
+  <!-- Outer Frame Border -->
+  <rect x="2" y="2" width="1196" height="336" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="2"/>
+
+  <!-- Top Status Pill -->
+  <g>
+    <rect x="54" y="40" width="444" height="30" rx="15" fill="#0F172A" fill-opacity="0.9" stroke="#334155" stroke-width="1.2"/>
+    <circle class="pulse-ring" cx="73" cy="55" r="4.5" fill="none" stroke="#10B981" stroke-width="1.8"/>
+    <circle cx="73" cy="55" r="4.5" fill="#10B981"/>
+    <text x="89" y="59" class="sans" font-size="11" font-weight="700" letter-spacing="1.1" fill="#CBD5E1">OPEN TO DATA &amp; BI ROLES  •  DOMINICAN REPUBLIC</text>
+  </g>
+
+  <!-- Handle Intro -->
+  <text x="54" y="104" class="mono" font-size="13.5" font-weight="600" fill="#FBBF24">&gt;_ Hello, World! I am @Blkphxenix</text>
+
+  <!-- Main Name -->
+  <text x="54" y="150" class="sans" font-size="37" font-weight="800" letter-spacing="-0.4" fill="#F8FAFC">Julián E. De La Cruz Charles</text>
+
+  <!-- Role Subtitle -->
+  <text x="54" y="188" class="sans" font-size="19.5" font-weight="700" fill="url(#titleGrad)">Data Analyst  •  Business Intelligence  •  SQL &amp; Python ETL</text>
+
+  <!-- Concise Summary -->
+  <text x="54" y="225" class="sans" font-size="14.2" fill="#94A3B8">Architecting dimensional Star Schemas, automated Python/SQL ETL pipelines,</text>
+  <text x="54" y="247" class="sans" font-size="14.2" fill="#94A3B8">and executive Power BI dashboards that turn raw metrics into strategic growth.</text>
+
+  <!-- Skill Highlight Pills -->
+  <g class="sans" font-size="11.5" font-weight="600">
+    <rect x="54" y="274" width="106" height="28" rx="14" fill="#0C192C" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="107" y="292" fill="#BAE6FD" text-anchor="middle">SQL Server</text>
+
+    <rect x="170" y="274" width="98" height="28" rx="14" fill="#1F1608" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="219" y="292" fill="#FDE68A" text-anchor="middle">Power BI</text>
+
+    <rect x="278" y="274" width="132" height="28" rx="14" fill="#081E1A" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="344" y="292" fill="#A7F3D0" text-anchor="middle">Python &amp; Pandas</text>
+
+    <rect x="420" y="274" width="122" height="28" rx="14" fill="#17112B" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="481" y="292" fill="#DDD6FE" text-anchor="middle">Advanced DAX</text>
+
+    <rect x="552" y="274" width="142" height="28" rx="14" fill="#1F1124" stroke="#EC4899" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="623" y="292" fill="#FBCFE8" text-anchor="middle">EN C1  /  ES Native</text>
+  </g>
+
+  <!-- Right Column: Live Analytics Telemetry Widget -->
+  <g class="telemetry-card">
+    <rect x="748" y="38" width="404" height="264" rx="16" fill="#0B1120" fill-opacity="0.94" stroke="#1E293B" stroke-width="1.5"/>
+
+    <!-- Window Header -->
+    <circle cx="770" cy="57" r="4.5" fill="#EF4444" fill-opacity="0.85"/>
+    <circle cx="785" cy="57" r="4.5" fill="#F59E0B" fill-opacity="0.85"/>
+    <circle cx="800" cy="57" r="4.5" fill="#10B981" fill-opacity="0.85"/>
+    <text x="818" y="61" class="mono" font-size="11" fill="#64748B">analytics_overview.pbix</text>
+
+    <rect x="1084" y="47" width="50" height="20" rx="10" fill="#064E3B" stroke="#10B981" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="1109" y="60.5" class="mono" font-size="9.5" font-weight="700" fill="#34D399" text-anchor="middle">LIVE</text>
+
+    <line x1="748" y1="76" x2="1152" y2="76" stroke="#1E293B" stroke-width="1.2"/>
+
+    <!-- Chart Gridlines -->
+    <g stroke="#1E293B" stroke-width="1" stroke-dasharray="3 3">
+      <line x1="772" y1="104" x2="1128" y2="104"/>
+      <line x1="772" y1="134" x2="1128" y2="134"/>
+      <line x1="772" y1="164" x2="1128" y2="164"/>
+      <line x1="772" y1="194" x2="1128" y2="194"/>
+    </g>
+
+    <!-- Chart Bars -->
+    <g class="bar-anim" fill="url(#barAmberCyan)">
+      <rect x="784" y="156" width="22" height="38" rx="4"/>
+      <rect x="826" y="142" width="22" height="52" rx="4"/>
+      <rect x="868" y="148" width="22" height="46" rx="4"/>
+      <rect x="910" y="128" width="22" height="66" rx="4"/>
+      <rect x="952" y="118" width="22" height="76" rx="4"/>
+      <rect x="994" y="124" width="22" height="70" rx="4"/>
+      <rect x="1036" y="104" width="22" height="90" rx="4"/>
+      <rect x="1078" y="92" width="22" height="102" rx="4"/>
+    </g>
+
+    <!-- Glowing Trend Spline -->
+    <path class="trend-line" d="M 795 150 C 820 138, 855 144, 879 140 C 905 135, 935 114, 963 112 C 990 110, 1020 106, 1047 98 C 1066 92, 1078 88, 1089 85" fill="none" stroke="url(#trendGrad)" stroke-width="2.8" stroke-linecap="round"/>
+
+    <!-- Data Nodes on Trendline -->
+    <circle cx="795" cy="150" r="3.5" fill="#38BDF8"/>
+    <circle cx="921" cy="124" r="3.5" fill="#38BDF8"/>
+    <circle cx="1047" cy="98" r="4" fill="#FBBF24"/>
+    <circle cx="1089" cy="85" r="4.5" fill="#F59E0B" stroke="#FEF3C7" stroke-width="1.5"/>
+
+    <!-- 3 KPI Metric Cards -->
+    <g>
+      <!-- KPI 1 -->
+      <rect x="766" y="210" width="114" height="74" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <text x="823" y="243" class="sans" font-size="20" font-weight="800" fill="#FBBF24" text-anchor="middle">-70%</text>
+      <text x="823" y="262" class="sans" font-size="10.2" font-weight="600" fill="#94A3B8" text-anchor="middle">SQL Audit Time</text>
+      <text x="823" y="275" class="mono" font-size="8.5" fill="#64748B" text-anchor="middle">inventory_db</text>
+
+      <!-- KPI 2 -->
+      <rect x="891" y="210" width="118" height="74" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <text x="950" y="243" class="sans" font-size="20" font-weight="800" fill="#38BDF8" text-anchor="middle">30.7K+</text>
+      <text x="950" y="262" class="sans" font-size="10.2" font-weight="600" fill="#94A3B8" text-anchor="middle">Records Parsed</text>
+      <text x="950" y="275" class="mono" font-size="8.5" fill="#64748B" text-anchor="middle">python_eda</text>
+
+      <!-- KPI 3 -->
+      <rect x="1020" y="210" width="114" height="74" rx="10" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <text x="1077" y="243" class="sans" font-size="20" font-weight="800" fill="#A78BFA" text-anchor="middle">ITLA</text>
+      <text x="1077" y="262" class="sans" font-size="10.2" font-weight="600" fill="#94A3B8" text-anchor="middle">Data Science</text>
+      <text x="1077" y="275" class="mono" font-size="8.5" fill="#64748B" text-anchor="middle">6+ certs</text>
+    </g>
+  </g>
+</svg>
