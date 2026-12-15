@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/p5-header.png" width="100%" alt="Julian — Data Analyst" />
+  <img src="./assets/makoto-header.jpg" width="100%" alt="Makoto Niijima — Persona 5" />
 
   <p>
     <a href="https://github.com/Blkphxenix?tab=repositories">
