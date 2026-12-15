@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 132" width="100%" role="img" aria-label="Featured Repository: Data-Science-Daily-Lab">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="0" y="0" width="440" height="132" rx="6" fill="#E60012"/>
+  <polygon points="365,0 440,0 440,56" fill="#0A0A0A" fill-opacity="0.22"/>
+
+  <!-- Repo Bookmark Icon -->
+  <path d="M 24 22 H 36 V 38 L 30 34 L 24 38 Z" fill="none" stroke="#FFFFFF" stroke-width="1.8"/>
+  <text x="46" y="34" class="sans" font-size="16" font-weight="800" fill="#FFFFFF">Data-Science-Daily-Lab</text>
+
+  <text x="24" y="62" class="sans" font-size="12.5" font-weight="600" fill="#111111">Applied Data Science, SQL, ETL &amp; Business Intelligence</text>
+  <text x="24" y="81" class="sans" font-size="12.5" font-weight="600" fill="#111111">case studies with reproducible datasets and Python code.</text>
+
+  <circle cx="30" cy="108" r="5.5" fill="#0A0A0A"/>
+  <text x="42" y="112" class="sans" font-size="12" font-weight="700" fill="#FFFFFF">Python  ·  SQL  ·  Power BI</text>
+</svg>

@@ -1,156 +1,100 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Julián E. De La Cruz Charles — Data Analyst & Business Intelligence" width="100%" />
+  <img src="./assets/p5-header.png" width="100%" alt="Julian — Data Analyst" />
 
-  <br />
-
-  <!-- Quick Connect & Credentials -->
   <p>
-    <a href="https://www.linkedin.com/in/julian-el%C3%ADas-de-la-cruz-charles-6b0a17309/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Juli%C3%A1n%20De%20La%20Cruz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:kirizuto278@gmail.com">
-      <img src="https://img.shields.io/badge/Email-kirizuto278%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
     <a href="https://github.com/Blkphxenix?tab=repositories">
-      <img src="https://img.shields.io/badge/Portfolio-Data%20%26%20BI%20Projects-F59E0B?style=for-the-badge&logo=github&logoColor=0B0F19" alt="Portfolio" />
+      <img src="https://img.shields.io/github/stars/Blkphxenix?affiliations=OWNER&style=for-the-badge&label=STARS&labelColor=E60012&color=0D1117" alt="Stars" />
     </a>
-    <img src="https://img.shields.io/badge/Languages-ES%20Native%20%7C%20EN%20C1-10B981?style=for-the-badge" alt="Bilingual ES/EN C1" />
+    <a href="https://github.com/Blkphxenix/Anime-Data-Analysis">
+      <img src="https://img.shields.io/github/forks/Blkphxenix/Anime-Data-Analysis?style=for-the-badge&label=FORKS&labelColor=E60012&color=0D1117" alt="Forks" />
+    </a>
+    <a href="https://github.com/Blkphxenix?tab=followers">
+      <img src="https://img.shields.io/github/followers/Blkphxenix?style=for-the-badge&label=FOLLOWERS&labelColor=E60012&color=0D1117" alt="Followers" />
+    </a>
   </p>
 </div>
 
-<img src="./assets/section-divider.svg" width="100%" alt="" />
+<br />
 
-### 👨‍💻 About Me
+<img align="left" width="265" src="./assets/p5-emblem.png" alt="Phantom Emblem" />
 
-I am a **Data Analyst & Business Intelligence Specialist** (Data Analytics & Data Science @ **ITLA**) based in the **Dominican Republic** and fully bilingual (**English C1 / Native Spanish**). I specialize in transforming unstructured operational datasets into reliable relational schemas, automated **Python & SQL** pipelines, and high-impact **Power BI** dashboards that empower executive decision-making.
+<h4 align="center">Who Am I?</h4>
 
-- 🔭 **Current Focus:** Dimensional **Star Schema** modeling, **Advanced DAX** (Time Intelligence, profitability KPIs), and end-to-end **Python/SQL ETL** automation.
-- 📈 **Proven Impact:** Engineered SQL Server inventory & analytics databases replacing manual ledgers—cutting query and reconciliation times by **70%**.
-- 🎓 **Academic Background:** Associate Degree (*Tecnólogo*) in **Data Analytics & Data Science** at *Instituto Tecnológico de las Américas (ITLA)*.
-- 💬 **Ask Me About:** `SQL Server` · `MySQL` · `Power BI & DAX` · `Power Query` · `Python (Pandas, Seaborn)` · `Data Storytelling`.
+<p align="justify">
+I am a Data Analyst studying <code>Data Analytics and Data Science</code> at <code>ITLA</code> and a bilingual professional (<code>English C1</code> / <code>Spanish</code>), actively focused on transforming raw datasets into clear, reliable systems for decision-making. My journey is driven by continuous learning, hands-on practice, and delivering structured analytical solutions for real-world problems.
+</p>
 
-<details>
-  <summary><b>🇩🇴 Leer perfil profesional en Español</b></summary>
-  <br />
-  <blockquote>
-    Soy <b>Analista de Datos y Especialista en Business Intelligence</b> en formación en el <b>Instituto Tecnológico de las Américas (ITLA)</b> y profesional bilingüe (<b>Inglés C1 / Español Nativo</b>). Me especializo en modelado relacional y dimensional (<i>Star Schema</i>), automatización de flujos <b>ETL con Python y SQL</b>, y diseño de tableros ejecutivos interactivos en <b>Power BI (DAX avanzado y Power Query)</b> orientados a optimizar procesos operativos y respaldar decisiones estratégicas basadas en evidencia.
-  </blockquote>
-</details>
+<p align="justify">
+Over time, I have built solid experience across the data analytics workflow, with a strong passion for <code>Business Intelligence</code> and <code>Exploratory Data Analysis</code>, where statistical logic meets visual storytelling. Alongside relational database design in <code>SQL Server</code> and <code>MySQL</code>, I build automated cleaning and transformation pipelines using <code>Python</code>, <code>Pandas</code>, and <code>Seaborn</code>.
+</p>
+
+<p align="justify">
+At the moment, I am developing end-to-end analytics case studies, dimensional <code>Star Schema</code> models, and interactive executive dashboards with <code>Power BI</code> and <code>DAX</code>—constantly sharpening my problem-solving versatility and technical precision.
+</p>
+
+<br clear="left" />
+
+<div align="center">
+  <h5>You can Click here</h5>
+  <p>
+    <a href="https://www.linkedin.com/in/julian-el%C3%ADas-de-la-cruz-charles-6b0a17309/" target="_blank">
+      <img src="https://img.shields.io/badge/LINKEDIN-E60012?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:kirizuto278@gmail.com">
+      <img src="https://img.shields.io/badge/GMAIL-E60012?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+    </a>
+    <a href="https://github.com/Blkphxenix?tab=repositories">
+      <img src="https://img.shields.io/badge/PROJECTS-E60012?style=for-the-badge&logo=github&logoColor=white" alt="Projects" />
+    </a>
+  </p>
+</div>
 
 <br />
 
+<img align="right" width="92" src="./assets/p5-dagger.png" alt="" />
+
+> [!CAUTION]
+> Analysis is never finished, it only gets sharper.
+>
+> What you see here is built with practice, curiosity, and persistence.
+
+<br clear="right" />
+
 <div align="center">
-  <img src="./assets/data-pipeline.svg" alt="End-to-End Analytics & BI Architecture" width="100%" />
+  <img src="./assets/p5-contributions.svg" width="330" alt="My Contributions" />
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Blkphxenix&bg_color=0d1117&color=ffffff&line=e60012&point=ffffff&area=true&area_color=e60012&hide_border=true&custom_title=My%20Contributions" width="100%" alt="My Contributions Graph" />
 </div>
 
-<img src="./assets/section-divider.svg" width="100%" alt="" />
-
-### 🛠️ Technical Arsenal
+<br />
 
 <table>
   <tr>
-    <td width="26%"><b>🗄️ Databases & Modeling</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/Star%20Schema%20%26%203NF-38BDF8?style=flat-square" alt="Star Schema" />
+    <td width="48%" align="center" valign="top">
+      <img src="./assets/p5-techstack.svg" width="265" alt="My Tech Stack" />
+      <br /><br />
+      <img src="https://skillicons.dev/icons?i=py,r,mysql,postgres,mongodb,sqlite,powershell,git,github,vscode&perline=5&theme=dark" alt="Tech Stack" />
+      <br /><br />
+      <img src="https://img.shields.io/badge/Power%20BI-E60012?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" />
+      <img src="https://img.shields.io/badge/SQL%20Server-0D1117?style=flat-square&logo=microsoftsqlserver&logoColor=E60012" alt="SQL Server" />
+      <img src="https://img.shields.io/badge/DAX-E60012?style=flat-square" alt="DAX" />
+      <img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+      <img src="https://img.shields.io/badge/Excel-E60012?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
     </td>
-  </tr>
-  <tr>
-    <td><b>📊 Business Intelligence</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=0B0F19" alt="Power BI" />
-      <img src="https://img.shields.io/badge/Advanced%20DAX-F59E0B?style=flat-square" alt="Advanced DAX" />
-      <img src="https://img.shields.io/badge/Power%20Query%20(ETL)-217346?style=flat-square" alt="Power Query" />
-      <img src="https://img.shields.io/badge/Excel%20(Power%20Pivot)-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
-      <img src="https://img.shields.io/badge/Data%20Storytelling-8B5CF6?style=flat-square" alt="Data Storytelling" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>🐍 Python & Analytics</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" alt="Seaborn" />
-      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib" />
-      <img src="https://img.shields.io/badge/Statistical%20EDA-10B981?style=flat-square" alt="EDA" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>⚙️ Workflow & Tooling</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-      <img src="https://img.shields.io/badge/SSMS-CC2927?style=flat-square" alt="SSMS" />
+    <td width="52%" align="center" valign="top">
+      <a href="https://github.com/Blkphxenix/Data-Science-Daily-Lab">
+        <img src="./assets/p5-featured-repo.svg" width="100%" alt="Data-Science-Daily-Lab" />
+      </a>
+      <br /><br />
+      <img src="https://streak-stats.demolab.com?user=Blkphxenix&theme=dark&hide_border=true&background=0D1117&ring=E60012&fire=E60012&currStreakLabel=E60012&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=9CA3AF&dates=6B7280" width="100%" alt="GitHub Streak" />
     </td>
   </tr>
 </table>
 
-<img src="./assets/section-divider.svg" width="100%" alt="" />
-
-### 🚀 Featured Projects & Case Studies
-
 <div align="center">
-  <a href="https://github.com/Blkphxenix/Anime-Data-Analysis">
-    <img src="./assets/featured-project-anime.svg" alt="Featured Repository: Anime-Data-Analysis" width="100%" />
-  </a>
-</div>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📊 Executive Sales & KPI Performance BI</h4>
-      <p><b>Stack:</b> <code>Power BI</code> · <code>DAX</code> · <code>Star Schema</code> · <code>Power Query</code></p>
-      <ul>
-        <li>Architected a dimensional <b>Star Schema</b> integrating multi-source fact and dimension tables.</li>
-        <li>Engineered custom <b>DAX Time Intelligence</b> measures (MoM/YoY growth, gross & net margins).</li>
-        <li>Designed executive UX dashboards pinpointing revenue bottlenecks and top-performing SKUs.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>⚙️ Automated SQL & Python ETL Framework</h4>
-      <p><b>Stack:</b> <code>Python</code> · <code>Pandas</code> · <code>SQL Server</code> · <code>Excel</code></p>
-      <ul>
-        <li>Built modular Python scripts to ingest, validate, and sanitize inconsistent transactional records.</li>
-        <li>Deployed relational <b>SQL Server</b> schemas that reduced inventory audit & query latency by <b>70%</b>.</li>
-        <li>Automated scheduled SQL loads and standardized analytical Excel reporting deliverables.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<img src="./assets/section-divider.svg" width="100%" alt="" />
-
-### 🎓 Education & Certifications
-
-| Institution | Credential / Program | Focus Area |
-| :--- | :--- | :--- |
-| 🏛️ **ITLA** | **Associate Degree in Data Analytics & Data Science** *(2024 – 2027)* | SQL/NoSQL, Statistical Modeling, BI, Data Governance |
-| 🏅 **Google / Coursera** | **Ask Questions to Make Data-Driven Decisions** | Analytical Problem Framing & Stakeholder KPIs |
-| 🏅 **ITLA** | **Business Intelligence with Power BI** | Star Schema Modeling, Power Query & Executive Dashboards |
-| 🏅 **INDOTEL** | **Advanced Data Science (*Ciencia de Datos - Nivel Avanzado*)** | Statistical Analysis, Python & Predictive Foundations |
-| 🏅 **INFOTEP** | **Database Administration (ABD) · Python · Data Storytelling** | Relational SQL Administration, Automation & Executive Comms |
-
-<img src="./assets/section-divider.svg" width="100%" alt="" />
-
-### 📈 Activity & Contribution Grid
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Blkphxenix&theme=tokyonight&hide_border=true&background=0B0F19&ring=F59E0B&fire=FBBF24&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B" alt="Blkphxenix GitHub Streak" height="165" />
-
-  <br /><br />
-
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Blkphxenix/Blkphxenix/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Blkphxenix/Blkphxenix/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Blkphxenix/Blkphxenix/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Blkphxenix/Blkphxenix/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
-
-  <br />
-
-  <sub>⚡ Crafted for data-driven impact • <b>Julián E. De La Cruz Charles (@Blkphxenix)</b></sub>
 </div>
