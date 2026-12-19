@@ -5,8 +5,8 @@
     <a href="https://github.com/Blkphxenix?tab=repositories">
       <img src="https://img.shields.io/github/stars/Blkphxenix?affiliations=OWNER&style=for-the-badge&label=STARS&labelColor=E60012&color=0D1117" alt="Stars" />
     </a>
-    <a href="https://github.com/Blkphxenix/Anime-Data-Analysis">
-      <img src="https://img.shields.io/github/forks/Blkphxenix/Anime-Data-Analysis?style=for-the-badge&label=FORKS&labelColor=E60012&color=0D1117" alt="Forks" />
+    <a href="https://github.com/Blkphxenix/Data-Science-Daily-Lab">
+      <img src="https://img.shields.io/github/last-commit/Blkphxenix/Data-Science-Daily-Lab?style=for-the-badge&label=DAILY%20LAB&labelColor=E60012&color=0D1117" alt="Daily Lab Activity" />
     </a>
     <a href="https://github.com/Blkphxenix?tab=followers">
       <img src="https://img.shields.io/github/followers/Blkphxenix?style=for-the-badge&label=FOLLOWERS&labelColor=E60012&color=0D1117" alt="Followers" />
