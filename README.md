@@ -5,8 +5,8 @@
     <a href="https://github.com/Blkphxenix?tab=repositories">
       <img src="https://img.shields.io/github/stars/Blkphxenix?affiliations=OWNER&style=for-the-badge&label=STARS&labelColor=E60012&color=0D1117" alt="Stars" />
     </a>
-    <a href="https://github.com/Blkphxenix/Data-Science-Daily-Lab">
-      <img src="https://img.shields.io/github/last-commit/Blkphxenix/Data-Science-Daily-Lab?style=for-the-badge&label=DAILY%20LAB&labelColor=E60012&color=0D1117" alt="Daily Lab Activity" />
+    <a href="https://github.com/Blkphxenix/xlclean">
+      <img src="https://img.shields.io/github/last-commit/Blkphxenix/xlclean?style=for-the-badge&label=XLCLEAN&labelColor=E60012&color=0D1117" alt="xlclean Activity" />
     </a>
     <a href="https://github.com/Blkphxenix?tab=followers">
       <img src="https://img.shields.io/github/followers/Blkphxenix?style=for-the-badge&label=FOLLOWERS&labelColor=E60012&color=0D1117" alt="Followers" />
@@ -16,26 +16,21 @@
 
 <br />
 
-<img align="left" width="265" src="./assets/p5-emblem.png" alt="Phantom Emblem" />
+<img align="left" width="245" src="./assets/p5-emblem.png" alt="Phantom Emblem" />
 
-<h4 align="center">Who Am I?</h4>
+<h4 align="center">About Me</h4>
 
-<p align="justify">
-I am a Data Analyst studying <code>Data Analytics and Data Science</code> at <code>ITLA</code> and a bilingual professional (<code>English C1</code> / <code>Spanish</code>), actively focused on transforming raw datasets into clear, reliable systems for decision-making. My journey is driven by continuous learning, hands-on practice, and delivering structured analytical solutions for real-world problems.
+<p>
+Hi, I'm <b>Julián</b> — a <code>Data Analytics & Data Science</code> student at <code>ITLA</code> (Dominican Republic), bilingual in <code>English (C1)</code> and <code>Spanish</code>, currently preparing for my first <b>Junior Data Analyst / BI Intern</b> role.
 </p>
 
-<p align="justify">
-Over time, I have built solid experience across the data analytics workflow, with a strong passion for <code>Business Intelligence</code> and <code>Exploratory Data Analysis</code>, where statistical logic meets visual storytelling. Alongside relational database design in <code>SQL Server</code> and <code>MySQL</code>, I build automated cleaning and transformation pipelines using <code>Python</code>, <code>Pandas</code>, and <code>Seaborn</code>.
-</p>
-
-<p align="justify">
-At the moment, I am developing end-to-end analytics case studies, dimensional <code>Star Schema</code> models, and interactive executive dashboards with <code>Power BI</code> and <code>DAX</code>—constantly sharpening my problem-solving versatility and technical precision.
+<p>
+Most of my hands-on work focuses on four practical areas I use in class and personal projects: cleaning messy spreadsheets in <code>Python</code> (<code>Pandas</code>, <code>openpyxl</code>, <code>pytest</code>), writing analytical queries in <code>SQL Server</code> and <code>MySQL</code>, building <code>Star Schema</code> models and <code>DAX</code> reports in <code>Power BI</code>, and standardizing operational workbooks in <code>Excel</code>.
 </p>
 
 <br clear="left" />
 
 <div align="center">
-  <h5>You can Click here</h5>
   <p>
     <a href="https://www.linkedin.com/in/julian-el%C3%ADas-de-la-cruz-charles-6b0a17309/" target="_blank">
       <img src="https://img.shields.io/badge/LINKEDIN-E60012?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -44,19 +39,26 @@ At the moment, I am developing end-to-end analytics case studies, dimensional <c
       <img src="https://img.shields.io/badge/GMAIL-E60012?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
     </a>
     <a href="https://github.com/Blkphxenix?tab=repositories">
-      <img src="https://img.shields.io/badge/PROJECTS-E60012?style=for-the-badge&logo=github&logoColor=white" alt="Projects" />
+      <img src="https://img.shields.io/badge/REPOSITORIES-E60012?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
     </a>
   </p>
 </div>
 
+### Current Repositories (Completed vs. In Progress)
+
+| Repository | Status | Stack | What It Actually Contains |
+| :--- | :---: | :--- | :--- |
+| **[Anime-Data-Analysis](https://github.com/Blkphxenix/Anime-Data-Analysis)** | `Completed` | `Python` · `Pandas` · `Seaborn` | Exploratory analysis of **30,763 real MyAnimeList titles** (score distributions, studio output, and format trends). |
+| **[xlclean](https://github.com/Blkphxenix/xlclean)** | `In Development (v0.1)` | `Python` · `openpyxl` · `pytest` · `CI` | Open-source Python library to detect separate tables inside messy, human-formatted Excel sheets (Stage 1 island detector tested with `pytest`; Stages 2–4 in [`ROADMAP.md`](https://github.com/Blkphxenix/xlclean/blob/main/ROADMAP.md)). |
+| **[PowerBI-SQL-Analytics-Lab](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab)** | `Active (4 Built / 6 Planned)` | `Power BI (.pbix)` · `T-SQL` · `DAX` · `Power Query` | 3 native **Power BI Desktop (`.pbix`)** workbooks with Power Query/Model View screenshots + 1 completed Star Schema/T-SQL retail margin case (6 additional cases planned). |
+| **[Data-Science-Daily-Lab](https://github.com/Blkphxenix/Data-Science-Daily-Lab)** | `Practice Lab` | `Python` · `SQL` · `PowerShell` | Daily technical practice scripts on synthetic dirty-data scenarios (ETL quarantine rules, SQL RFM/window queries, log audits, and baseline ML). |
+
 <br />
 
-<img align="right" width="92" src="./assets/p5-dagger.png" alt="" />
+<img align="right" width="84" src="./assets/p5-dagger.png" alt="" />
 
 > [!CAUTION]
-> Analysis is never finished, it only gets sharper.
->
-> What you see here is built with practice, curiosity, and persistence.
+> Analysis is never finished — it only gets clearer with practice.
 
 <br clear="right" />
 
@@ -71,9 +73,9 @@ At the moment, I am developing end-to-end analytics case studies, dimensional <c
 <table>
   <tr>
     <td width="48%" align="center" valign="top">
-      <img src="./assets/p5-techstack.svg" width="265" alt="My Tech Stack" />
+      <img src="./assets/p5-techstack.svg" width="265" alt="Tools I Use" />
       <br /><br />
-      <img src="https://skillicons.dev/icons?i=py,r,mysql,postgres,mongodb,sqlite,powershell,git,github,vscode&perline=5&theme=dark" alt="Tech Stack" />
+      <img src="https://skillicons.dev/icons?i=py,mysql,sqlite,powershell,git,github,vscode&perline=4&theme=dark" alt="Tools Used in My Repos" />
       <br /><br />
       <img src="https://img.shields.io/badge/Power%20BI-E60012?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" />
       <img src="https://img.shields.io/badge/SQL%20Server-0D1117?style=flat-square&logo=microsoftsqlserver&logoColor=E60012" alt="SQL Server" />
@@ -82,8 +84,8 @@ At the moment, I am developing end-to-end analytics case studies, dimensional <c
       <img src="https://img.shields.io/badge/Excel-E60012?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
     </td>
     <td width="52%" align="center" valign="top">
-      <a href="https://github.com/Blkphxenix/Data-Science-Daily-Lab">
-        <img src="./assets/p5-featured-repo.svg" width="100%" alt="Data-Science-Daily-Lab" />
+      <a href="https://github.com/Blkphxenix/xlclean">
+        <img src="./assets/p5-featured-repo.svg" width="100%" alt="xlclean — Python Excel Table Extractor" />
       </a>
       <br /><br />
       <img src="https://streak-stats.demolab.com?user=Blkphxenix&theme=dark&hide_border=true&background=0D1117&ring=E60012&fire=E60012&currStreakLabel=E60012&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=9CA3AF&dates=6B7280" width="100%" alt="GitHub Streak" />
