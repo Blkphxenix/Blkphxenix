@@ -50,7 +50,7 @@ Most of my hands-on work focuses on four practical areas I use in class and pers
 | :--- | :---: | :--- | :--- |
 | **[Anime-Data-Analysis](https://github.com/Blkphxenix/Anime-Data-Analysis)** | `Completed` | `Python` · `Pandas` · `Seaborn` | Exploratory analysis of **30,763 real MyAnimeList titles** (score distributions, studio output, and format trends). |
 | **[xlclean](https://github.com/Blkphxenix/xlclean)** | `In Development (v0.1)` | `Python` · `openpyxl` · `pytest` · `CI` | Open-source Python library to detect separate tables inside messy, human-formatted Excel sheets (Stage 1 island detector tested with `pytest`; Stages 2–4 in [`ROADMAP.md`](https://github.com/Blkphxenix/xlclean/blob/main/ROADMAP.md)). |
-| **[PowerBI-SQL-Analytics-Lab](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab)** | `Active (4 Built / 6 Planned)` | `Power BI (.pbix)` · `T-SQL` · `DAX` · `Power Query` | 3 native **Power BI Desktop (`.pbix`)** workbooks with Power Query/Model View screenshots + 1 completed Star Schema/T-SQL retail margin case (6 additional cases planned). |
+| **[PowerBI-SQL-Analytics-Lab](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab)** | `Active (1 Built / 6 Planned)` | `Power BI` · `T-SQL` · `DAX` · `Power Query` | Star Schema modeling, T-SQL window queries, Power Query (`M`), and reconciled DAX measures (Case 01 completed; Cases 02–07 queued in [`ROADMAP.md`](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab/blob/main/ROADMAP.md)). |
 | **[Data-Science-Daily-Lab](https://github.com/Blkphxenix/Data-Science-Daily-Lab)** | `Practice Lab` | `Python` · `SQL` · `PowerShell` | Daily technical practice scripts on synthetic dirty-data scenarios (ETL quarantine rules, SQL RFM/window queries, log audits, and baseline ML). |
 
 <br />
@@ -73,9 +73,9 @@ Most of my hands-on work focuses on four practical areas I use in class and pers
 <table>
   <tr>
     <td width="48%" align="center" valign="top">
-      <img src="./assets/p5-techstack.svg" width="265" alt="Tools I Use" />
+      <img src="./assets/p5-techstack.svg" width="265" alt="My Tech Stack" />
       <br /><br />
-      <img src="https://skillicons.dev/icons?i=py,mysql,sqlite,powershell,git,github,vscode&perline=4&theme=dark" alt="Tools Used in My Repos" />
+      <img src="https://skillicons.dev/icons?i=py,r,mysql,postgres,mongodb,sqlite,powershell,git,github,vscode&perline=5&theme=dark" alt="Tech Stack" />
       <br /><br />
       <img src="https://img.shields.io/badge/Power%20BI-E60012?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" />
       <img src="https://img.shields.io/badge/SQL%20Server-0D1117?style=flat-square&logo=microsoftsqlserver&logoColor=E60012" alt="SQL Server" />
