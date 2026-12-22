@@ -21,11 +21,11 @@
 <h4 align="center">About Me</h4>
 
 <p>
-Hi, I'm <b>Julián</b> — a <code>Data Analytics & Data Science</code> student at <code>ITLA</code> (Dominican Republic), bilingual in <code>English (C1)</code> and <code>Spanish</code>, currently preparing for my first <b>Junior Data Analyst / BI Intern</b> role.
+Hi, I'm <b>Julián</b> — a <code>Data Analytics & Data Science</code> graduate from <code>ITLA</code> (Dominican Republic), bilingual in <code>English (C1)</code> and <code>Spanish</code>, currently looking for my first <b>Junior Data Analyst / BI Analyst</b> role.
 </p>
 
 <p>
-Most of my hands-on work focuses on four practical areas I use in class and personal projects: cleaning messy spreadsheets in <code>Python</code> (<code>Pandas</code>, <code>openpyxl</code>, <code>pytest</code>), writing analytical queries in <code>SQL Server</code> and <code>MySQL</code>, building <code>Star Schema</code> models and <code>DAX</code> reports in <code>Power BI</code>, and standardizing operational workbooks in <code>Excel</code>.
+My hands-on work focuses on four practical areas across my analytics projects: cleaning messy spreadsheets in <code>Python</code> (<code>Pandas</code>, <code>openpyxl</code>, <code>pytest</code>), writing analytical queries in <code>SQL Server</code> and <code>MySQL</code>, building <code>Star Schema</code> models and <code>DAX</code> reports in <code>Power BI</code>, and standardizing operational workbooks in <code>Excel</code>.
 </p>
 
 <br clear="left" />
