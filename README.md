@@ -1,102 +1,95 @@
 <div align="center">
-  <img src="./assets/julian-p5-header.jpg" width="100%" alt="Julian E. de la Cruz Charles — BI | EXCEL | PYTHON | SQL" />
-
-  <p>
-    <a href="https://github.com/Blkphxenix?tab=repositories">
-      <img src="https://img.shields.io/github/stars/Blkphxenix?affiliations=OWNER&style=for-the-badge&label=STARS&labelColor=E60012&color=0D1117" alt="Stars" />
-    </a>
-    <a href="https://github.com/Blkphxenix/xlclean">
-      <img src="https://img.shields.io/github/last-commit/Blkphxenix/xlclean?style=for-the-badge&label=XLCLEAN&labelColor=E60012&color=0D1117" alt="xlclean Activity" />
-    </a>
-    <a href="https://github.com/Blkphxenix?tab=followers">
-      <img src="https://img.shields.io/github/followers/Blkphxenix?style=for-the-badge&label=FOLLOWERS&labelColor=E60012&color=0D1117" alt="Followers" />
-    </a>
-  </p>
+  <img src="./assets/header-banner.png" width="100%" alt="Julián E. De La Cruz — Data & BI Analytics" />
 </div>
 
-<br />
+<h1 align="center">Julián E. De La Cruz</h1>
+<h3 align="center">Data &amp; BI Analyst</h3>
 
-<img align="left" width="245" src="./assets/p5-emblem.png" alt="Phantom Emblem" />
+<p align="center">
+  <code>SQL</code> &nbsp;·&nbsp; <code>Python ETL</code> &nbsp;·&nbsp; <code>Power BI</code> &nbsp;·&nbsp; <code>Advanced Excel</code>
+</p>
 
-<h4 align="center">About Me</h4>
+<p align="center">
+  Building reliable data pipelines, dimensional models, and executive dashboards from messy operational data.
+</p>
+
+<h2 align="center">About Me</h2>
+
+<img align="right" width="320" src="./assets/profile-spec.svg" alt="Julián De La Cruz — Profile Spec" />
 
 <p>
-Hi, I'm <b>Julián</b> — a <code>Data Analytics & Data Science</code> graduate from <code>ITLA</code> (Dominican Republic), bilingual in <code>English (C1)</code> and <code>Spanish</code>, currently looking for my first <b>Junior Data Analyst / BI Analyst</b> role.
+  <b>Julián</b> here — a <b>Data Analytics &amp; Data Science</b> graduate from <b>ITLA</b> (Dominican Republic), bilingual in <b>English (C1)</b> and <b>Spanish (Native)</b>.
 </p>
 
 <p>
-My hands-on work focuses on four practical areas across my analytics projects: cleaning messy spreadsheets in <code>Python</code> (<code>Pandas</code>, <code>openpyxl</code>, <code>pytest</code>), writing analytical queries in <code>SQL Server</code> and <code>MySQL</code>, building <code>Star Schema</code> models and <code>DAX</code> reports in <code>Power BI</code>, and standardizing operational workbooks in <code>Excel</code>.
+  I enjoy turning unstructured spreadsheets and raw relational tables into clean, reproducible datasets using <b>Python</b> and <b>SQL</b>, backed by automated validation and clear business logic.
 </p>
 
-<br clear="left" />
+<p>
+  Currently focused on open-source Excel table extraction (<a href="https://github.com/Blkphxenix/xlclean"><b>xlclean</b></a>), <b>Star Schema</b> dimensional modeling, and interactive <b>Power BI</b> reporting with <b>DAX</b> and <b>Power Query</b>.
+</p>
 
-<div align="center">
-  <p>
-    <a href="https://www.linkedin.com/in/julian-el%C3%ADas-de-la-cruz-charles-6b0a17309/" target="_blank">
-      <img src="https://img.shields.io/badge/LINKEDIN-E60012?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:kirizuto278@gmail.com">
-      <img src="https://img.shields.io/badge/GMAIL-E60012?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
-    <a href="https://github.com/Blkphxenix?tab=repositories">
-      <img src="https://img.shields.io/badge/REPOSITORIES-E60012?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
-    </a>
-  </p>
-</div>
-
-### Current Repositories (Completed vs. In Progress)
-
-| Repository | Status | Stack | What It Actually Contains |
-| :--- | :---: | :--- | :--- |
-| **[Anime-Data-Analysis](https://github.com/Blkphxenix/Anime-Data-Analysis)** | `Completed` | `Python` · `Pandas` · `Seaborn` | Exploratory analysis of **30,763 real MyAnimeList titles** (score distributions, studio output, and format trends). |
-| **[xlclean](https://github.com/Blkphxenix/xlclean)** | `In Development (v0.1)` | `Python` · `openpyxl` · `pytest` · `CI` | Open-source Python library to detect separate tables inside messy, human-formatted Excel sheets (Stage 1 island detector tested with `pytest`; Stages 2–4 in [`ROADMAP.md`](https://github.com/Blkphxenix/xlclean/blob/main/ROADMAP.md)). |
-| **[PowerBI-SQL-Analytics-Lab](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab)** | `Active (1 Built / 6 Planned)` | `Power BI` · `T-SQL` · `DAX` · `Power Query` | Star Schema modeling, T-SQL window queries, Power Query (`M`), and reconciled DAX measures (Case 01 completed; Cases 02–07 queued in [`ROADMAP.md`](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab/blob/main/ROADMAP.md)). |
-| **[Data-Science-Daily-Lab](https://github.com/Blkphxenix/Data-Science-Daily-Lab)** | `Practice Lab` | `Python` · `SQL` · `PowerShell` | Daily technical practice scripts on synthetic dirty-data scenarios (ETL quarantine rules, SQL RFM/window queries, log audits, and baseline ML). |
-
-<br />
-
-<img align="right" width="84" src="./assets/p5-dagger.png" alt="" />
-
-> [!CAUTION]
-> Analysis is never finished — it only gets clearer with practice.
+<p>
+  My goal is simple: write maintainable analytical code, protect data integrity, and deliver metrics that make decisions easier.
+</p>
 
 <br clear="right" />
 
+<h2 align="center">Selected Projects</h2>
+
+| Repository | Focus | Stack | Overview |
+| :--- | :--- | :--- | :--- |
+| **[xlclean](https://github.com/Blkphxenix/xlclean)** | `Open-Source Library` | `Python` · `openpyxl` · `Pandas` · `pytest` | Detects and extracts structured DataFrames from messy, human-formatted Excel sheets (merged headers, subtotals, CI). |
+| **[PowerBI-SQL-Analytics-Lab](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab)** | `BI & Dimensional Modeling` | `Power BI` · `DAX` · `Power Query` · `T-SQL` | Star Schema data modeling, analytical T-SQL window queries, automated Power Query (`M`) flows, and reconciled KPI measures. |
+| **[Data-Science-Daily-Lab](https://github.com/Blkphxenix/Data-Science-Daily-Lab)** | `ETL & Data Quality` | `Python` · `SQL` · `Pandas` · `PowerShell` | Applied scripts for dirty-data quarantine pipelines, SQL cohort/window analysis, and automated operational audits. |
+
+<h2 align="center">Connect</h2>
+
 <div align="center">
-  <img src="./assets/p5-contributions.svg" width="330" alt="My Contributions" />
-  <br /><br />
-  <img src="https://raw.githubusercontent.com/Blkphxenix/Blkphxenix/output/p5-activity-graph.svg" width="100%" alt="My Contributions Graph" />
+  <a href="https://github.com/Blkphxenix" target="_blank">
+    <img src="./assets/connect-github.svg" width="46" height="46" alt="GitHub" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/julian-delacruz-analytics/" target="_blank">
+    <img src="./assets/connect-linkedin.svg" width="46" height="46" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:kirizuto278@gmail.com">
+    <img src="./assets/connect-gmail.svg" width="46" height="46" alt="Email" />
+  </a>
 </div>
 
-<br />
-
-<table>
-  <tr>
-    <td width="48%" align="center" valign="top">
-      <img src="./assets/p5-techstack.svg" width="265" alt="My Tech Stack" />
-      <br /><br />
-      <img src="https://skillicons.dev/icons?i=py,r,mysql,postgres,mongodb,sqlite,powershell,git,github,vscode&perline=5&theme=dark" alt="Tech Stack" />
-      <br /><br />
-      <img src="https://img.shields.io/badge/Power%20BI-E60012?style=flat-square&logo=powerbi&logoColor=white" alt="Power BI" />
-      <img src="https://img.shields.io/badge/SQL%20Server-0D1117?style=flat-square&logo=microsoftsqlserver&logoColor=E60012" alt="SQL Server" />
-      <img src="https://img.shields.io/badge/DAX-E60012?style=flat-square" alt="DAX" />
-      <img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
-      <img src="https://img.shields.io/badge/Excel-E60012?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel" />
-    </td>
-    <td width="52%" align="center" valign="top">
-      <a href="https://github.com/Blkphxenix/xlclean">
-        <img src="./assets/p5-featured-repo.svg" width="100%" alt="xlclean — Python Excel Table Extractor" />
-      </a>
-      <br /><br />
-      <img src="https://streak-stats.demolab.com?user=Blkphxenix&theme=dark&hide_border=true&background=0D1117&ring=E60012&fire=E60012&currStreakLabel=E60012&sideNums=FFFFFF&currStreakNum=FFFFFF&sideLabels=9CA3AF&dates=6B7280" width="100%" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
+<h2 align="center">Tech Stack</h2>
 
 <div align="center">
+  <p>
+    <img src="https://skillicons.dev/icons?i=py,postgres,mysql,mongodb,sqlite,r,powershell,git,github,vscode&theme=dark" alt="Core Tools" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/SQL%20Server-161B22?style=flat-square&logo=microsoftsqlserver&logoColor=E6EDF3&labelColor=0D1117" alt="SQL Server" />
+    <img src="https://img.shields.io/badge/Power%20BI-161B22?style=flat-square&logo=powerbi&logoColor=E6EDF3&labelColor=0D1117" alt="Power BI" />
+    <img src="https://img.shields.io/badge/DAX%20%26%20Power%20Query-161B22?style=flat-square&logoColor=E6EDF3" alt="DAX & Power Query" />
+    <img src="https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=E6EDF3&labelColor=0D1117" alt="Pandas" />
+    <img src="https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=E6EDF3&labelColor=0D1117" alt="NumPy" />
+    <img src="https://img.shields.io/badge/Pytest-161B22?style=flat-square&logo=pytest&logoColor=E6EDF3&labelColor=0D1117" alt="Pytest" />
+    <img src="https://img.shields.io/badge/Advanced%20Excel-161B22?style=flat-square&logo=microsoftexcel&logoColor=E6EDF3&labelColor=0D1117" alt="Advanced Excel" />
+  </p>
+</div>
+
+<h2 align="center">GitHub Stats</h2>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Blkphxenix&theme=dark&hide_border=false&border_radius=8&background=0D1117&border=30363D&stroke=21262D&ring=58A6FF&fire=79C0FF&currStreakLabel=79C0FF&sideNums=E6EDF3&currStreakNum=F0F6FC&sideLabels=8B949E&dates=6E7681" alt="GitHub Streak" />
+</div>
+
+<h2 align="center">Activity Graph</h2>
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Blkphxenix/Blkphxenix/output/activity-graph.svg" width="100%" alt="Contribution Activity Graph" />
+  <br /><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Blkphxenix/Blkphxenix/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Blkphxenix/Blkphxenix/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Blkphxenix/Blkphxenix/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <img alt="Contribution Grid" src="https://raw.githubusercontent.com/Blkphxenix/Blkphxenix/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </div>

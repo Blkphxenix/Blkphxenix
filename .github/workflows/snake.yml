@@ -1,4 +1,4 @@
-name: Generate Contribution Snake & P5 Activity Graph
+name: Generate Contribution Snake & Activity Graph
 
 on:
   schedule:
@@ -22,10 +22,10 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-dark&color_snake=#E60012&color_dots=#161B22,#4A040A,#8A030E,#C40212,#E60012
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FFFFFF&color_dots=#161B22,#4A040A,#8A030E,#C40212,#E60012
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#334155&color_dots=#EBEDF0,#CBD5E1,#94A3B8,#64748B,#334155
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#E6EDF3&color_dots=#161B22,#1E293B,#334155,#58A6FF,#79C0FF
 
-      - name: Generate Persona 5 Live Activity Graph SVG
+      - name: Generate Sober Dark-Slate Live Activity Graph SVG
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
@@ -57,7 +57,7 @@ jobs:
               headers={
                   "Authorization": f"Bearer {token}",
                   "Content-Type": "application/json",
-                  "User-Agent": "p5-profile-graph",
+                  "User-Agent": "sober-profile-graph",
               },
           )
           with urllib.request.urlopen(req) as resp:
@@ -67,16 +67,16 @@ jobs:
               d
               for w in payload["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
               for d in w["contributionDays"]
-          ][-14:]
+          ][-31:]
 
           counts = [int(d["contributionCount"]) for d in days]
           max_c = max(max(counts), 5)
           step = max(1, math.ceil(max_c / 5))
           y_top_val = step * 5
 
-          W, H = 840, 275
-          x0, x1 = 76, 804
-          y0, y1 = 224, 52
+          W, H = 840, 280
+          x0, x1 = 72, 806
+          y0, y1 = 228, 56
           n = len(counts)
 
           pts = []
@@ -85,7 +85,6 @@ jobs:
               py = y0 - (y0 - y1) * (c / y_top_val)
               pts.append((px, py))
 
-          # Monotone horizontal tangents so curve never overshoots below baseline y0
           slopes = []
           for i in range(n):
               if i == 0:
@@ -116,35 +115,37 @@ jobs:
               grid.append(f'<text x="{x0 - 12}" y="{gy + 4:.1f}" fill="#8B949E" font-size="10.5" text-anchor="end">{val}</text>')
 
           for i, (px, py) in enumerate(pts):
-              grid.append(f'<line x1="{px:.1f}" y1="{y1}" x2="{px:.1f}" y2="{y0}" stroke="#161B22" stroke-width="1"/>')
-              grid.append(f'<text x="{px:.1f}" y="{y0 + 20}" fill="#8B949E" font-size="10.5" text-anchor="middle">{i + 1}</text>')
+              if i % 2 == 0 or i == n - 1:
+                  label = days[i]["date"][8:10].lstrip("0") or "0"
+                  grid.append(f'<line x1="{px:.1f}" y1="{y1}" x2="{px:.1f}" y2="{y0}" stroke="#161B22" stroke-width="1"/>')
+                  grid.append(f'<text x="{px:.1f}" y="{y0 + 20}" fill="#8B949E" font-size="10" text-anchor="middle">{label}</text>')
 
           dots = "".join(
-              f'<circle cx="{px:.1f}" cy="{py:.1f}" r="3.4" fill="#FFFFFF" stroke="#E60012" stroke-width="2"/>'
-              for px, py in pts
+              f'<circle cx="{px:.1f}" cy="{py:.1f}" r="2.8" fill="#0D1117" stroke="#79C0FF" stroke-width="1.8"/>'
+              for i, (px, py) in enumerate(pts) if counts[i] > 0 or i in (0, n - 1)
           )
 
-          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="My Contributions">
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="100%" role="img" aria-label="Contribution Activity Graph">
             <defs>
-              <linearGradient id="p5Area" x1="0%" y1="0%" x2="0%" y2="100%">
-                <stop offset="0%" stop-color="#E60012" stop-opacity="0.38"/>
-                <stop offset="100%" stop-color="#E60012" stop-opacity="0.02"/>
+              <linearGradient id="slateArea" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.28"/>
+                <stop offset="100%" stop-color="#58A6FF" stop-opacity="0.01"/>
               </linearGradient>
               <style>
-                text {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }}
+                text {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }}
               </style>
             </defs>
-            <rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="6" fill="#0D1117" stroke="#161B22" stroke-width="1"/>
-            <text x="{W/2:.0f}" y="28" fill="#F0F6FC" font-size="13.5" font-weight="600" text-anchor="middle">My Contributions</text>
-            <text x="22" y="{(y0+y1)/2:.0f}" fill="#8B949E" font-size="11" text-anchor="middle" transform="rotate(-90 22 {(y0+y1)/2:.0f})">Contributions</text>
-            <text x="{(x0+x1)/2:.0f}" y="{H - 10}" fill="#8B949E" font-size="11" text-anchor="middle">Days (Last 14 Days)</text>
+            <rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+            <text x="{W/2:.0f}" y="29" fill="#E6EDF3" font-size="13" font-weight="600" text-anchor="middle">{user}&apos;s Contribution Graph (Last 30 Days)</text>
+            <text x="22" y="{(y0+y1)/2:.0f}" fill="#8B949E" font-size="10.5" text-anchor="middle" transform="rotate(-90 22 {(y0+y1)/2:.0f})">Contributions</text>
+            <text x="{(x0+x1)/2:.0f}" y="{H - 10}" fill="#8B949E" font-size="10.5" text-anchor="middle">Day of Month</text>
             {"".join(grid)}
-            <path d="{area_d}" fill="url(#p5Area)"/>
-            <path d="{line_d}" fill="none" stroke="#E60012" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="{area_d}" fill="url(#slateArea)"/>
+            <path d="{line_d}" fill="none" stroke="#58A6FF" stroke-width="2.2" stroke-linecap="round"/>
             {dots}
           </svg>'''
 
-          out = pathlib.Path("dist/p5-activity-graph.svg")
+          out = pathlib.Path("dist/activity-graph.svg")
           out.parent.mkdir(parents=True, exist_ok=True)
           out.write_text(svg, encoding="utf-8")
           print("Generated", out, "max=", max_c, "counts=", counts)

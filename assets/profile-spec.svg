@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 232" width="320" role="img" aria-label="Julián De La Cruz — Profile Summary">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; font-size: 11.5px; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .key  { fill: #8B949E; }
+      .val  { fill: #E6EDF3; }
+      .acc  { fill: #79C0FF; }
+      .dim  { fill: #484F58; }
+    </style>
+  </defs>
+
+  <!-- Card Container -->
+  <rect x="0.5" y="0.5" width="339" height="231" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="1"/>
+
+  <!-- Top Window Bar -->
+  <path d="M 1 8.5 A 7.5 7.5 0 0 1 8.5 1 H 331.5 A 7.5 7.5 0 0 1 339 8.5 V 32 H 1 Z" fill="#161B22"/>
+  <line x1="1" y1="32" x2="339" y2="32" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Sober Monochrome Window Controls -->
+  <circle cx="18" cy="16.5" r="4.5" fill="#30363D"/>
+  <circle cx="32" cy="16.5" r="4.5" fill="#30363D"/>
+  <circle cx="46" cy="16.5" r="4.5" fill="#30363D"/>
+  <text x="170" y="20.5" class="mono key" font-size="11" text-anchor="middle">julian.yml</text>
+
+  <!-- Spec Content -->
+  <text x="20" y="56" class="mono"><tspan class="acc">role</tspan><tspan class="dim">:</tspan><tspan class="val">      Data &amp; BI Analyst</tspan></text>
+  <text x="20" y="76" class="mono"><tspan class="acc">education</tspan><tspan class="dim">:</tspan><tspan class="val"> ITLA · Data Analytics</tspan></text>
+  <text x="20" y="96" class="mono"><tspan class="acc">languages</tspan><tspan class="dim">:</tspan><tspan class="val"> EN (C1) · ES (Native)</tspan></text>
+  <text x="20" y="116" class="mono"><tspan class="acc">location</tspan><tspan class="dim">:</tspan><tspan class="val">  Dominican Republic</tspan></text>
+
+  <line x1="20" y1="132" x2="320" y2="132" stroke="#21262D" stroke-width="1"/>
+
+  <text x="20" y="152" class="mono"><tspan class="acc">core_focus</tspan><tspan class="dim">:</tspan></text>
+  <text x="28" y="172" class="mono"><tspan class="dim">-</tspan><tspan class="val"> SQL &amp; Star Schema Modeling</tspan></text>
+  <text x="28" y="191" class="mono"><tspan class="dim">-</tspan><tspan class="val"> Python ETL &amp; Test Automation</tspan></text>
+  <text x="28" y="210" class="mono"><tspan class="dim">-</tspan><tspan class="val"> Power BI (DAX · Power Query)</tspan></text>
+</svg>
